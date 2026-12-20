@@ -1,6 +1,6 @@
 package {
     name = "image_png"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1402 K 无损图片 (图形与媒体 / 图片格式)"
